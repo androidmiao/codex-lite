@@ -1,0 +1,17 @@
+[package]
+name = "codex-lite-cli"
+description = "CLI frontend for codex-lite agent"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+codex-lite-core = { path = "../core" }
+sandbox-exec = { path = "../sandbox-exec" }
+mcp-client = { path = "../mcp-client" }
+
+tokio = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
